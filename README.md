@@ -40,7 +40,6 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 streamlit run app.py
 ```
-
 The dataset downloads from the public seaborn-data repository the first time the application runs. An internet connection is needed for the initial download.
 
 ## Dataset
@@ -54,3 +53,5 @@ https://github.com/mwaskom/seaborn-data
 - Cross-validation and hyperparameter tuning use training data only.
 - Final metrics are calculated on a separate held-out test set.
 - This project is for educational use. Predictions are estimates and should not be interpreted as certainty.
+
+
